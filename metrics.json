@@ -1,0 +1,19 @@
+{
+  "accuracy": 0.6367892976588628,
+  "macro_f1": 0.63604045605855,
+  "per_class_f1": {
+    "negative": 0.7184661957618567,
+    "neutral": 0.5,
+    "positive": 0.6896551724137931
+  },
+  "per_class_precision": {
+    "negative": 0.7235772357723578,
+    "neutral": 0.472168905950096,
+    "positive": 0.7261410788381742
+  },
+  "per_class_recall": {
+    "negative": 0.7134268537074149,
+    "neutral": 0.531317494600432,
+    "positive": 0.6566604127579737
+  }
+}
